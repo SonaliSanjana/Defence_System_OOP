@@ -1,0 +1,4 @@
+Position: CLOSED | Value: 100
+Defence: Helicopter | Soldier Count: 5 | Ammo Amount: 2
+Defence: Submarine | Soldier Count: 3 | Ammo Amount: 7
+Defence: Tank | Soldier Count: 4 | Ammo Amount: 3

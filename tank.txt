@@ -1,0 +1,5 @@
+Public : Shoot
+Private :how much soldier count?
+Public : hii
+Public : hii
+Area was cleared (1 time)
